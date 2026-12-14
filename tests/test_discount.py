@@ -6,9 +6,9 @@ from app.discount import final_price
 @pytest.mark.parametrize(
     "amount, expected",
     [
-        (1000, 1000),  # меньше порога: без скидки
-        (4999, 4999),  # на единицу меньше порога: без скидки
-        (5000, 4750),  # порог: скидка 5 %
+        (1000, 1000),
+        (4999, 4999),
+        (5000, 4750),
     ],
 )
 def test_final_price(amount, expected):
